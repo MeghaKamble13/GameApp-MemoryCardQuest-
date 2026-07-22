@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Memory Card Quest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="homePage">
+    <h1 class="logo">🎉 Memory Card Quest 🎉</h1>
+    <h2>Select Level & Theme:</h2>
+    <button onclick="startGame('easy','fruits')">Easy Fruits 🍎</button>
+    <button onclick="startGame('medium','animals')">Medium Animals 🐯</button>
+    <button onclick="startGame('hard','words')">Hard Words ✍️</button>
+    <button onclick="startGame('expert','numbers')">Expert Numbers 🔢</button>
+  </div>
+
+  <div class="game-board" id="board"></div>
+  <p id="status">Moves: 0</p>
+  <p id="timer">Time: 0s</p>
+
+  <div id="controls">
+    <button id="nextLevelBtn" style="display:none;" onclick="nextLevel()">Next Level ➡️</button>
+    <button id="restartBtn" style="display:none;" onclick="restartGame()">Restart 🔄</button>
+    <button id="mainMenuBtn" style="display:none;" onclick="goToMainMenu()">Main Menu 🏠</button>
+  </div>
+
+  <div id="celebration" style="display:none; font-size:40px; margin-top:20px;">
+    🎉 🎊
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
